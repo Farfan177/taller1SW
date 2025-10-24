@@ -189,3 +189,11 @@ body, ul, li, p, a, label, input, div {
 
 /* Extra large devices (large desktops, 1200px and up)*/
 @media (min-width: 1200px) {}
+
+/* Styles for Featured Products */
+.featured-products { padding: 3rem 0; background: #f9f9f9; }
+.featured-products h2 { margin-bottom: 1rem; font-size: 2rem; }
+.cards { display: flex; gap: 1rem; flex-wrap: wrap; }
+.card { padding: 1rem; border-radius: 8px; box-shadow: 0 1px 3px rgba(0,0,0,0.08); background: #fff; flex: 1; min-width: 220px; }
+.card h3 { margin-top: 0; }
+.btn { display: inline-block; margin-top: 0.75rem; text-decoration: none; padding: 0.4rem 0.8rem; border-radius: 6px; border: 1px solid #ccc; }
